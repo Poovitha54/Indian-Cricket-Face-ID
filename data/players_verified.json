@@ -1,0 +1,1285 @@
+{
+  "metadata": {
+    "description": "Verified factual profiles and international career statistics for Indian cricket players.",
+    "policy": "Only verified facts from Wikipedia/ICC/BCCI summaries are stored. Null values indicate unverified or inapplicable fields and are never fabricated.",
+    "primary_source": "Wikipedia (en.wikipedia.org)"
+  },
+  "players": {
+    "Virat Kohli": {
+      "full_name": "Virat Kohli",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Top-order batter",
+      "teams": ["India", "Delhi", "Royal Challengers Bengaluru"],
+      "international_career": {
+        "test_debut": "20 June 2011 vs West Indies",
+        "odi_debut": "18 August 2008 vs Sri Lanka",
+        "t20i_debut": "12 June 2010 vs Zimbabwe",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Most centuries in One Day International (ODI) cricket history.",
+        "Led India to its first-ever Test series victory in Australia (2018-19).",
+        "Member of India's 2011 ICC Cricket World Cup and 2013 ICC Champions Trophy winning squads."
+      ],
+      "major_achievements": [
+        "Sir Garfield Sobers Trophy - ICC Men's Cricketer of the Decade (2011-2020)",
+        "Sir Garfield Sobers Trophy - ICC Men's Cricketer of the Year (2017, 2018)",
+        "ICC ODI Cricketer of the Year (2012, 2017, 2018, 2023)"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 123, "innings": 210, "runs": 9230, "average": 46.85, "strike_rate": 55.75, "highest": "254*", "hundreds": 30, "fifties": 31},
+        "ODIs": {"matches": 325, "innings": 289, "runs": 15449, "average": 58.74, "strike_rate": 93.35, "highest": "183", "hundreds": 57, "fifties": 80},
+        "T20Is": {"matches": 125, "innings": 117, "runs": 4188, "average": 48.69, "strike_rate": 137.04, "highest": "122*", "hundreds": 1, "fifties": 38}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "9,230 Test runs with 30 centuries and a highest score of 254*",
+        "4,188 T20I runs at an average of 48.69",
+        "Surpassed Sachin Tendulkar's record for most ODI centuries"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Virat_Kohli"
+    },
+    "Rohit Sharma": {
+      "full_name": "Rohit Gurunath Sharma",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Top-order batter",
+      "teams": ["India", "Mumbai", "Deccan Chargers", "Mumbai Indians"],
+      "international_career": {
+        "test_debut": "6 November 2013 vs West Indies",
+        "odi_debut": "23 June 2007 vs Ireland",
+        "t20i_debut": "19 September 2007 vs England",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Holds the world record for highest individual score in an ODI (264 vs Sri Lanka).",
+        "Only player to score three double-centuries in ODI cricket.",
+        "Captained India to victory in the ICC Men's T20 World Cup."
+      ],
+      "major_achievements": [
+        "ICC Men's ODI Cricketer of the Year (2019)",
+        "Most centuries in ICC Men's Cricket World Cup history",
+        "Named in ICC Men's ODI Team of the Decade"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 67, "innings": 116, "runs": 4301, "average": 40.57, "strike_rate": 57.06, "highest": "212", "hundreds": 12, "fifties": 18},
+        "ODIs": {"matches": 299, "innings": null, "runs": 12470, "average": 49.28, "strike_rate": null, "highest": "264", "hundreds": 37, "fifties": 63},
+        "T20Is": {"matches": 159, "innings": 151, "runs": 4231, "average": 32.05, "strike_rate": 140.89, "highest": "121*", "hundreds": 5, "fifties": 32}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 67, "wickets": 2, "average": 112.0, "economy": 3.51, "best": "1/26", "five_wickets": 0},
+        "ODIs": {"matches": 299, "wickets": 9, "average": 59.22, "economy": 5.24, "best": "2/27", "five_wickets": 0},
+        "T20Is": {"matches": 159, "wickets": 1, "average": 113.0, "economy": 9.97, "best": "1/22", "five_wickets": 0}
+      },
+      "milestones": [
+        "Highest ODI individual score of 264",
+        "5 T20I centuries (4,231 T20I runs)",
+        "Three ODI double-centuries"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+    },
+    "Jasprit Bumrah": {
+      "full_name": "Jasprit Jasbirsingh Bumrah",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Fast bowler",
+      "teams": ["India", "Gujarat", "Mumbai Indians"],
+      "international_career": {
+        "test_debut": "5 January 2018 vs South Africa",
+        "odi_debut": "23 January 2016 vs Australia",
+        "t20i_debut": "26 January 2016 vs Australia",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "World No. 1 ranked Test bowler across SENA and subcontinental conditions.",
+        "Renowned for unorthodox action, yorkers, and death-overs control.",
+        "Match-winning role in India's ICC Men's T20 World Cup triumph."
+      ],
+      "major_achievements": [
+        "ICC Men's Test Team of the Year and ODI Team of the Year selections",
+        "ICC Tournament Player of the Tournament honors"
+      ],
+      "batting_stats": {},
+      "bowling_stats": {
+        "Tests": {"matches": 54, "wickets": 241, "average": 20.18, "economy": null, "best": "6/27", "five_wickets": null},
+        "ODIs": {"matches": 94, "wickets": 156, "average": 23.94, "economy": null, "best": "6/19", "five_wickets": null},
+        "T20Is": {"matches": 100, "wickets": 126, "average": 18.21, "economy": null, "best": "4/15", "five_wickets": null}
+      },
+      "milestones": [
+        "241 Test wickets at an average of 20.18",
+        "156 ODI wickets with best bowling of 6/19",
+        "126 T20I wickets at an average of 18.21"
+      ],
+      "source_name": "Wikipedia / SportsAdda",
+      "source_url": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+    },
+    "Hardik Pandya": {
+      "full_name": "Hardik Himanshu Pandya",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm medium-fast",
+      "playing_role": "All-rounder",
+      "teams": ["India", "Baroda", "Mumbai Indians", "Gujarat Titans", "Punjab Kings"],
+      "international_career": {
+        "test_debut": "26 July 2017 vs Sri Lanka",
+        "odi_debut": "16 October 2016 vs New Zealand",
+        "t20i_debut": "26 January 2016 vs Australia",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Premier fast-bowling all-rounder known for lower-order finishing and clutch spells.",
+        "Recorded Test best bowling of 5/28 and a Test century (108).",
+        "Delivered key all-round performances in India's ICC white-ball campaigns."
+      ],
+      "major_achievements": [
+        "Frequent selection in ICC global tournament Teams of the Tournament",
+        "Key member of India's ICC white-ball championship squads"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 11, "innings": 18, "runs": 532, "average": 31.29, "strike_rate": 73.89, "highest": "108", "hundreds": 1, "fifties": 4},
+        "ODIs": {"matches": 94, "innings": 68, "runs": 1904, "average": 32.83, "strike_rate": 110.89, "highest": "92*", "hundreds": 0, "fifties": 11},
+        "T20Is": {"matches": 138, "innings": 109, "runs": 2288, "average": 28.25, "strike_rate": 145.92, "highest": "71*", "hundreds": 0, "fifties": 9}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 11, "wickets": 17, "average": 31.06, "economy": 3.38, "best": "5/28", "five_wickets": 1},
+        "ODIs": {"matches": 94, "wickets": 91, "average": 35.51, "economy": 5.60, "best": "4/24", "five_wickets": 0},
+        "T20Is": {"matches": 138, "wickets": 114, "average": 27.13, "economy": 8.34, "best": "4/16", "five_wickets": 0}
+      },
+      "milestones": [
+        "Over 2,200 T20I runs and 114 T20I wickets",
+        "Test century (108) and Test five-wicket haul (5/28)"
+      ],
+      "source_name": "Wikipedia / CricTracker",
+      "source_url": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+    },
+    "Ravindra Jadeja": {
+      "full_name": "Ravindrasinh Anirudhsinh Jadeja",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Slow left-arm orthodox",
+      "playing_role": "All-rounder",
+      "teams": ["India", "Saurashtra", "Rajasthan Royals", "Kochi Tuskers Kerala", "Chennai Super Kings", "Gujarat Lions"],
+      "international_career": {
+        "test_debut": "13 December 2012 vs England",
+        "odi_debut": "8 February 2009 vs Sri Lanka",
+        "t20i_debut": "10 February 2009 vs Sri Lanka",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Elite left-arm spin all-rounder and one of the finest fielders in world cricket.",
+        "Crossed 4,000+ Test runs and 350+ Test wickets.",
+        "Key contributor to India's 2013 ICC Champions Trophy and subsequent ICC titles."
+      ],
+      "major_achievements": [
+        "Regular selection in ICC Men's Test Team of the Year",
+        "Highest Test score of 175* and 6 Test centuries"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 91, "innings": null, "runs": 4160, "average": 37.81, "strike_rate": null, "highest": "175*", "hundreds": 6, "fifties": 28},
+        "ODIs": {"matches": 212, "innings": null, "runs": 2905, "average": 32.27, "strike_rate": null, "highest": "87", "hundreds": 0, "fifties": 13},
+        "T20Is": {"matches": 74, "innings": null, "runs": 515, "average": 21.45, "strike_rate": null, "highest": "46*", "hundreds": 0, "fifties": 0}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "4,160 Test runs with 6 centuries",
+        "212 ODI appearances with 2,905 runs"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+    },
+    "Rishabh Pant": {
+      "full_name": "Rishabh Rajendra Pant",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Wicketkeeper-batter",
+      "teams": ["India", "Delhi", "Delhi Capitals", "Lucknow Super Giants"],
+      "international_career": {
+        "debut_year": "2017",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Unbeaten 89* at the Gabba (2021) to seal India's historic 2-1 Test series win in Australia.",
+        "First Indian wicketkeeper to score Test centuries in England, Australia, and South Africa.",
+        "Returned to international cricket 14 months after a life-threatening December 2022 crash."
+      ],
+      "major_achievements": [
+        "ICC Men's Emerging Cricketer of the Year (2018)",
+        "Inaugural ICC Men's Player of the Month (January 2021)",
+        "Member of India's 2024 ICC Men's T20 World Cup and 2025 ICC Champions Trophy winning squads"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 53, "innings": null, "runs": 3853, "average": 44.80, "strike_rate": null, "highest": "159*", "hundreds": 9, "fifties": 21},
+        "ODIs": {"matches": 31, "innings": null, "runs": 871, "average": 33.50, "strike_rate": null, "highest": "125*", "hundreds": 1, "fifties": 5},
+        "T20Is": {"matches": 76, "innings": null, "runs": 1209, "average": 23.25, "strike_rate": null, "highest": "65*", "hundreds": 0, "fifties": 3}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "Fastest Indian wicketkeeper to reach 1,000 Test runs",
+        "172 Test catches and 18 Test stumpings",
+        "9 Test centuries with a top score of 159*"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+    },
+    "KL Rahul": {
+      "full_name": "Kannaur Lokesh Rahul",
+      "batting_style": "Right-handed bat",
+      "bowling_style": null,
+      "playing_role": "Wicketkeeper-batter / Opening & Middle-order batter",
+      "teams": ["India", "Karnataka", "Royal Challengers Bangalore", "Sunrisers Hyderabad", "Punjab Kings", "Lucknow Super Giants", "Delhi Capitals"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "First Indian batter to score a century on ODI debut (vs Zimbabwe, 2016).",
+        "Scored international centuries across all three formats (Tests, ODIs, T20Is).",
+        "Won the IPL Orange Cap in 2020."
+      ],
+      "major_achievements": [
+        "Member of India's 2025 ICC Champions Trophy winning squad (ICC Team of the Tournament)",
+        "Named in 2023 ICC Men's Cricket World Cup Team of the Tournament (452 runs)"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 71, "innings": null, "runs": 4424, "average": 37.49, "strike_rate": null, "highest": "199", "hundreds": 13, "fifties": 21},
+        "ODIs": {"matches": 104, "innings": null, "runs": 3570, "average": 51.73, "strike_rate": null, "highest": "129*", "hundreds": 9, "fifties": 20},
+        "T20Is": {"matches": 72, "innings": null, "runs": 2265, "average": 37.75, "strike_rate": null, "highest": "110*", "hundreds": 2, "fifties": 22}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "13 Test centuries (highest score 199) and 9,237 First-Class runs",
+        "ODI batting average of 51.73 across 104 matches"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/KL_Rahul"
+    },
+    "Shubman Gill": {
+      "full_name": "Shubman Gill",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Top-order / Opening batter",
+      "teams": ["India", "Punjab", "Kolkata Knight Riders", "Gujarat Titans", "Glamorgan"],
+      "international_career": {
+        "debut_year": "2019",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Player of the Tournament in India's 2018 ICC Under-19 World Cup triumph (372 runs).",
+        "Fastest player in ODI history to reach 2,000 and 2,500 runs.",
+        "Recorded ODI double century and Test highest score of 269."
+      ],
+      "major_achievements": [
+        "Member of India's 2025 ICC Champions Trophy winning squad",
+        "Multiple-time ICC Men's Player of the Month winner"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": null, "innings": null, "runs": null, "average": 43.26, "strike_rate": null, "highest": "269", "hundreds": 11, "fifties": 19},
+        "ODIs": {"matches": null, "innings": null, "runs": null, "average": 64.13, "strike_rate": null, "highest": "223*", "hundreds": 12, "fifties": 21},
+        "T20Is": {"matches": 36, "innings": 36, "runs": 869, "average": 28.03, "strike_rate": null, "highest": "126*", "hundreds": 1, "fifties": 3}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "Test highest score of 269 and 11 Test centuries",
+        "ODI highest score of 223* and 12 ODI centuries",
+        "T20I highest score of 126*"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Shubman_Gill"
+    },
+    "Mohammed Siraj": {
+      "full_name": "Mohammed Siraj",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Fast bowler",
+      "teams": ["India", "Hyderabad", "Warwickshire", "Sunrisers Hyderabad", "Royal Challengers Bengaluru", "Gujarat Titans"],
+      "international_career": {
+        "debut_year": "2017",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Produced a historic 6/21 spell in the 2023 Asia Cup Final against Sri Lanka.",
+        "Reached World No. 1 in the ICC Men's ODI Bowling Rankings in January 2023.",
+        "Key pace spearhead for India across Tests and white-ball cricket."
+      ],
+      "major_achievements": [
+        "World No. 1 ICC Men's ODI Bowler (January 2023)",
+        "Member of India's ICC Men's T20 World Cup winning squads (2024, 2026)"
+      ],
+      "batting_stats": {},
+      "bowling_stats": {
+        "Tests": {"matches": null, "wickets": null, "average": 29.74, "economy": null, "best": "6/15", "five_wickets": 5},
+        "ODIs": {"matches": null, "wickets": null, "average": null, "economy": null, "best": "6/21", "five_wickets": null},
+        "T20Is": {"matches": 17, "wickets": 17, "average": null, "economy": null, "best": "4/17", "five_wickets": null}
+      },
+      "milestones": [
+        "Best ODI bowling of 6/21 in the 2023 Asia Cup Final",
+        "Best Test bowling figures of 6/15 with 5 five-wicket hauls"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+    },
+    "Suryakumar Yadav": {
+      "full_name": "Suryakumar Ashok Yadav",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Batter",
+      "teams": ["India", "Mumbai", "Parsi Gymkhana", "Mumbai Indians", "Kolkata Knight Riders"],
+      "international_career": {
+        "debut_year": "2021",
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "One of the world's premier T20I batters with 4 T20I centuries.",
+        "Scored 3,272 T20I runs in 113 matches (as of March 2026).",
+        "Known for 360-degree strokeplay in white-ball cricket."
+      ],
+      "major_achievements": [
+        "4 T20I centuries and 25 T20I half-centuries",
+        "Top T20I score of 117"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 1, "innings": null, "runs": 8, "average": 8.00, "strike_rate": null, "highest": "8", "hundreds": 0, "fifties": 0},
+        "ODIs": {"matches": 37, "innings": null, "runs": 773, "average": 25.76, "strike_rate": null, "highest": "72*", "hundreds": 0, "fifties": 4},
+        "T20Is": {"matches": 113, "innings": null, "runs": 3272, "average": 36.35, "strike_rate": null, "highest": "117", "hundreds": 4, "fifties": 25}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "3,272 T20I runs across 113 matches",
+        "4 T20I centuries with a top score of 117"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+    },
+    "Sachin Tendulkar": {
+      "full_name": "Sachin Ramesh Tendulkar",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm leg break / off break",
+      "playing_role": "Top-order batter",
+      "teams": ["India", "Mumbai"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "All-time highest run-scorer in both Test (15,921) and ODI (18,426) cricket.",
+        "First player to score 100 international centuries and an ODI double century (200*).",
+        "Played 200 Test matches and 463 ODIs for India."
+      ],
+      "major_achievements": [
+        "100 international centuries (51 Test, 49 ODI)",
+        "2011 ICC Cricket World Cup winner"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 200, "innings": null, "runs": 15921, "average": 53.78, "strike_rate": null, "highest": "248*", "hundreds": 51, "fifties": 68},
+        "ODIs": {"matches": 463, "innings": null, "runs": 18426, "average": 44.83, "strike_rate": null, "highest": "200*", "hundreds": 49, "fifties": 96},
+        "T20Is": {"matches": 1, "innings": null, "runs": 10, "average": 10.00, "strike_rate": null, "highest": "10", "hundreds": 0, "fifties": 0}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "15,921 Test runs in 200 Tests",
+        "18,426 ODI runs in 463 ODIs",
+        "First batter to score 200* in men's ODIs"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+    },
+    "M.S. Dhoni": {
+      "full_name": "Mahendra Singh Dhoni",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Wicketkeeper-batter",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Captained India to three major ICC trophies (2007 T20 World Cup, 2011 ODI World Cup, 2013 Champions Trophy).",
+        "Scored 10,773 ODI runs at an average of 50.57.",
+        "Recorded a highest Test score of 224 and ODI best of 183*."
+      ],
+      "major_achievements": [
+        "2007 ICC World Twenty20, 2011 ICC Cricket World Cup, 2013 ICC Champions Trophy winning captain"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 90, "innings": null, "runs": 4876, "average": 38.09, "strike_rate": null, "highest": "224", "hundreds": 6, "fifties": 33},
+        "ODIs": {"matches": 350, "innings": null, "runs": 10773, "average": 50.57, "strike_rate": null, "highest": "183*", "hundreds": 10, "fifties": 73},
+        "T20Is": {"matches": 98, "innings": null, "runs": 1617, "average": 37.60, "strike_rate": null, "highest": "56", "hundreds": 0, "fifties": 2}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "10,773 ODI runs at 50.57 average",
+        "350 ODIs, 90 Tests, 98 T20Is"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/MS_Dhoni"
+    },
+    "Kapil Dev": {
+      "full_name": "Kapil Dev Ramlal Nikhanj",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm fast-medium",
+      "playing_role": "All-rounder",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs"]
+      },
+      "career_highlights": [
+        "Captained India to its first Cricket World Cup triumph in 1983.",
+        "Scored 5,248 Test runs and claimed 434 Test wickets.",
+        "Famous unbeaten 175* against Zimbabwe in the 1983 World Cup."
+      ],
+      "major_achievements": [
+        "1983 Prudential Cricket World Cup winning captain",
+        "434 Test wickets with 23 five-wicket hauls"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 131, "innings": null, "runs": 5248, "average": 31.05, "strike_rate": null, "highest": "163", "hundreds": 8, "fifties": 27},
+        "ODIs": {"matches": 225, "innings": null, "runs": 3783, "average": 23.79, "strike_rate": null, "highest": "175*", "hundreds": 1, "fifties": 14}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 131, "wickets": 434, "average": 29.64, "economy": null, "best": "9/83", "five_wickets": 23},
+        "ODIs": {"matches": 225, "wickets": 253, "average": 27.45, "economy": null, "best": "5/43", "five_wickets": 1}
+      },
+      "milestones": [
+        "5,248 Test runs and 434 Test wickets",
+        "Best Test bowling figures of 9/83"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kapil_Dev"
+    },
+    "Rahul Dravid": {
+      "full_name": "Rahul Sharad Dravid",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Top-order batter",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Scored 13,288 Test runs at an average of 52.31 across 164 Test matches.",
+        "Scored 10,889 ODI runs in 344 matches.",
+        "Recorded 36 Test centuries with a highest score of 270."
+      ],
+      "major_achievements": [
+        "36 Test centuries and 12 ODI centuries",
+        "Over 24,000 international runs"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 164, "innings": null, "runs": 13288, "average": 52.31, "strike_rate": null, "highest": "270", "hundreds": 36, "fifties": 63},
+        "ODIs": {"matches": 344, "innings": null, "runs": 10889, "average": 39.16, "strike_rate": null, "highest": "153", "hundreds": 12, "fifties": 83},
+        "T20Is": {"matches": 1, "innings": null, "runs": 31, "average": 31.00, "strike_rate": null, "highest": "31", "hundreds": 0, "fifties": 0}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "13,288 Test runs with 36 centuries",
+        "10,889 ODI runs across 344 matches"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+    },
+    "Sourav Ganguly": {
+      "full_name": "Sourav Chandidas Ganguly",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Batter",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs"]
+      },
+      "career_highlights": [
+        "Scored 11,363 ODI runs with 22 ODI centuries and a top score of 183.",
+        "Scored 7,212 Test runs with 16 centuries and a top score of 239.",
+        "Renowned former Indian captain."
+      ],
+      "major_achievements": [
+        "11,363 ODI runs and 7,212 Test runs",
+        "38 international centuries"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 113, "innings": null, "runs": 7212, "average": 42.17, "strike_rate": null, "highest": "239", "hundreds": 16, "fifties": 35},
+        "ODIs": {"matches": 311, "innings": null, "runs": 11363, "average": 41.02, "strike_rate": null, "highest": "183", "hundreds": 22, "fifties": 72}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "22 ODI centuries and 16 Test centuries",
+        "Highest Test score of 239"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+    },
+    "Virender Sehwag": {
+      "full_name": "Virender Sehwag",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Opening batter",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "First Indian to score a triple century in Test cricket (309, later 319).",
+        "Scored an ODI double century (219).",
+        "8,586 Test runs at an average of 49.34."
+      ],
+      "major_achievements": [
+        "Two Test triple centuries (highest 319)",
+        "ODI double century (219)"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 104, "innings": null, "runs": 8586, "average": 49.34, "strike_rate": null, "highest": "319", "hundreds": 23, "fifties": 32},
+        "ODIs": {"matches": 251, "innings": null, "runs": 8273, "average": 35.05, "strike_rate": null, "highest": "219", "hundreds": 15, "fifties": 38},
+        "T20Is": {"matches": 19, "innings": null, "runs": 394, "average": 21.88, "strike_rate": null, "highest": "57", "hundreds": 0, "fifties": 2}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 104, "wickets": 40, "average": 47.35, "economy": null, "best": null, "five_wickets": null},
+        "ODIs": {"matches": 251, "wickets": 96, "average": 40.13, "economy": null, "best": null, "five_wickets": null}
+      },
+      "milestones": [
+        "Highest Test score of 319",
+        "Highest ODI score of 219"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+    },
+    "Yuvraj Singh": {
+      "full_name": "Yuvraj Singh",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Slow left-arm orthodox",
+      "playing_role": "Middle-order batter / All-rounder",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Scored 8,701 ODI runs and took 111 ODI wickets across 304 matches.",
+        "Key architect in India's 2007 T20 World Cup and 2011 ODI World Cup triumphs."
+      ],
+      "major_achievements": [
+        "304 ODIs with 8,701 runs and 111 wickets",
+        "58 T20Is with 1,177 runs and 28 wickets"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 40, "innings": null, "runs": 1900, "average": 33.92, "strike_rate": null, "highest": "169", "hundreds": 3, "fifties": 11},
+        "ODIs": {"matches": 304, "innings": null, "runs": 8701, "average": 36.55, "strike_rate": null, "highest": "150", "hundreds": 14, "fifties": 52},
+        "T20Is": {"matches": 58, "innings": null, "runs": 1177, "average": 28.02, "strike_rate": null, "highest": "77*", "hundreds": 0, "fifties": 8}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 40, "wickets": 9, "average": 60.00, "economy": null, "best": null, "five_wickets": null},
+        "ODIs": {"matches": 304, "wickets": 111, "average": 38.68, "economy": null, "best": null, "five_wickets": null},
+        "T20Is": {"matches": 58, "wickets": 28, "average": 17.64, "economy": null, "best": null, "five_wickets": null}
+      },
+      "milestones": [
+        "8,701 ODI runs and 111 ODI wickets",
+        "14 ODI centuries and 52 ODI fifties"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+    },
+    "Anil Kumble": {
+      "full_name": "Anil Kumble",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm leg break (googly)",
+      "playing_role": "Bowler",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs"]
+      },
+      "career_highlights": [
+        "India's all-time leading wicket-taker in Tests (619) and ODIs (337).",
+        "Claimed all 10 wickets in a Test innings (10/74 vs Pakistan)."
+      ],
+      "major_achievements": [
+        "619 Test wickets with 35 five-wicket hauls and 8 ten-wicket hauls",
+        "10/74 in a single Test innings"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 132, "innings": null, "runs": 2506, "average": 17.77, "strike_rate": null, "highest": "110*", "hundreds": 1, "fifties": 5},
+        "ODIs": {"matches": 271, "innings": null, "runs": 938, "average": 10.53, "strike_rate": null, "highest": "26", "hundreds": 0, "fifties": 0}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 132, "wickets": 619, "average": 29.65, "economy": null, "best": "10/74", "five_wickets": 35},
+        "ODIs": {"matches": 271, "wickets": 337, "average": 30.89, "economy": null, "best": "6/12", "five_wickets": 2}
+      },
+      "milestones": [
+        "619 Test wickets across 132 Test matches",
+        "337 ODI wickets with best bowling of 6/12",
+        "1 Test century (110*)"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Anil_Kumble"
+    },
+    "Sunil Gavaskar": {
+      "full_name": "Sunil Manohar Gavaskar",
+      "batting_style": "Right-handed bat",
+      "bowling_style": null,
+      "playing_role": "Opening batter",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs"]
+      },
+      "career_highlights": [
+        "First batter in cricket history to reach 10,000 Test runs (10,122).",
+        "Scored 34 Test centuries at an average of 51.12."
+      ],
+      "major_achievements": [
+        "First player to cross 10,000 Test runs",
+        "34 Test centuries"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 125, "innings": null, "runs": 10122, "average": 51.12, "strike_rate": null, "highest": "236*", "hundreds": 34, "fifties": 45},
+        "ODIs": {"matches": 108, "innings": null, "runs": 3092, "average": 35.13, "strike_rate": null, "highest": "103*", "hundreds": 1, "fifties": 27}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "10,122 Test runs at 51.12 average",
+        "Highest Test score of 236*"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Sunil_Gavaskar"
+    },
+    "Zaheer Khan": {
+      "full_name": "Zaheer Khan",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Left-arm fast-medium",
+      "playing_role": "Fast bowler",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Claimed 311 Test wickets and 282 ODI wickets for India.",
+        "Renowned for swing and reverse-swing bowling."
+      ],
+      "major_achievements": [
+        "311 Test wickets (11 five-wicket hauls)",
+        "282 ODI wickets"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 92, "innings": null, "runs": 1231, "average": 11.94, "strike_rate": null, "highest": "75", "hundreds": 0, "fifties": 3},
+        "ODIs": {"matches": 200, "innings": null, "runs": 792, "average": 12.00, "strike_rate": null, "highest": "34*", "hundreds": 0, "fifties": 0}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 92, "wickets": 311, "average": 32.95, "economy": null, "best": "7/87", "five_wickets": 11},
+        "ODIs": {"matches": 200, "wickets": 282, "average": 29.44, "economy": null, "best": "5/42", "five_wickets": 1},
+        "T20Is": {"matches": 17, "wickets": 17, "average": 26.35, "economy": null, "best": "4/19", "five_wickets": 0}
+      },
+      "milestones": [
+        "311 Test wickets across 92 Tests",
+        "282 ODI wickets across 200 ODIs"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Zaheer_Khan"
+    },
+    "Smriti Mandhana": {
+      "full_name": "Smriti Shriniwas Mandhana",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Opening batter",
+      "teams": ["India Women"],
+      "international_career": {
+        "formats": ["Women's Tests", "Women's ODIs", "Women's T20Is"]
+      },
+      "career_highlights": [
+        "Premier opening batter for India Women across all three international formats.",
+        "Scored centuries in Women's Tests, ODIs, and T20Is."
+      ],
+      "major_achievements": [
+        "15 Women's ODI centuries",
+        "2 Women's Test centuries and 2 Women's T20I centuries"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 10, "innings": null, "runs": 917, "average": 53.94, "strike_rate": null, "highest": "149", "hundreds": 2, "fifties": 6},
+        "ODIs": {"matches": 126, "innings": null, "runs": 5686, "average": 48.18, "strike_rate": null, "highest": "137", "hundreds": 15, "fifties": 36},
+        "T20Is": {"matches": 182, "innings": null, "runs": 4923, "average": 31.15, "strike_rate": null, "highest": "124", "hundreds": 2, "fifties": 37}
+      },
+      "bowling_stats": {},
+      "milestones": [
+        "5,686 Women's ODI runs at 48.18 average",
+        "4,923 Women's T20I runs"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Smriti_Mandhana"
+    },
+    "Harmanpreet Kaur": {
+      "full_name": "Harmanpreet Kaur Bhullar",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "All-rounder",
+      "teams": ["India Women"],
+      "international_career": {
+        "formats": ["Women's Tests", "Women's ODIs", "Women's T20Is"]
+      },
+      "career_highlights": [
+        "Captain and middle-order mainstay of India Women.",
+        "Famous unbeaten 171* in Women's ODI World Cup semi-final and T20I century (103)."
+      ],
+      "major_achievements": [
+        "Highest Women's ODI score of 171*",
+        "Women's T20I century (103)"
+      ],
+      "batting_stats": {},
+      "bowling_stats": {},
+      "milestones": [
+        "Women's ODI top score of 171*",
+        "Women's T20I top score of 103"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur"
+    },
+    "Jhulan Goswami": {
+      "full_name": "Jhulan Nishit Goswami",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm medium-fast",
+      "playing_role": "Bowler / All-rounder",
+      "teams": ["India Women"],
+      "international_career": {
+        "formats": ["Women's Tests", "Women's ODIs", "Women's T20Is"]
+      },
+      "career_highlights": [
+        "Leading wicket-taker in Women's ODI cricket with 255 wickets across 204 matches.",
+        "Claimed 44 Women's Test wickets at an average of 17.36."
+      ],
+      "major_achievements": [
+        "255 Women's ODI wickets (best 6/31)",
+        "355 international wickets across formats"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 12, "innings": null, "runs": 291, "average": 24.25, "strike_rate": null, "highest": "69", "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 204, "innings": null, "runs": 1226, "average": 14.61, "strike_rate": null, "highest": "57", "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 68, "innings": null, "runs": 405, "average": 10.94, "strike_rate": null, "highest": "37*", "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 12, "wickets": 44, "average": 17.36, "economy": null, "best": "5/25", "five_wickets": null},
+        "ODIs": {"matches": 204, "wickets": 255, "average": 22.04, "economy": null, "best": "6/31", "five_wickets": null},
+        "T20Is": {"matches": 68, "wickets": 56, "average": 21.94, "economy": null, "best": "5/11", "five_wickets": null}
+      },
+      "milestones": [
+        "255 Women's ODI wickets across 204 matches",
+        "Five-wicket hauls in all three international formats"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Jhulan_Goswami"
+    },
+    "Ravichandran Ashwin": {
+      "full_name": "Ravichandran Ashwin",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Bowling all-rounder",
+      "teams": ["India", "Tamil Nadu"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "Over 537 Test wickets and 5 Test centuries as a bowling all-rounder.",
+        "156 ODI wickets across 116 matches and 72 T20I wickets."
+      ],
+      "major_achievements": [
+        "537+ Test wickets and 5 Test centuries",
+        "Best Test match figures of 12/85"
+      ],
+      "batting_stats": {
+        "ODIs": {"matches": 116, "innings": null, "runs": 707, "average": null, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 65, "innings": null, "runs": 184, "average": null, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "ODIs": {"matches": 116, "wickets": 156, "average": 33.20, "economy": null, "best": "4/25", "five_wickets": null},
+        "T20Is": {"matches": 65, "wickets": 72, "average": 23.22, "economy": null, "best": "4/8", "five_wickets": null}
+      },
+      "milestones": [
+        "156 ODI wickets and 72 T20I wickets",
+        "Best Test innings figures of 7/59"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+    },
+    "Mohammed Shami": {
+      "full_name": "Mohammed Shami Ahmed",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Fast bowler",
+      "teams": ["India"],
+      "international_career": {
+        "formats": ["Tests", "ODIs", "T20Is"]
+      },
+      "career_highlights": [
+        "229 Test wickets in 64 Tests and 206 ODI wickets in 108 ODIs.",
+        "Recorded best ODI bowling figures of 7/57."
+      ],
+      "major_achievements": [
+        "Best ODI bowling of 7/57",
+        "Over 460 international wickets across formats"
+      ],
+      "batting_stats": {
+        "Tests": {"matches": 64, "innings": null, "runs": 750, "average": 12.09, "strike_rate": null, "highest": "56*", "hundreds": 0, "fifties": null},
+        "ODIs": {"matches": 108, "innings": null, "runs": 225, "average": 7.75, "strike_rate": null, "highest": "25", "hundreds": 0, "fifties": 0},
+        "T20Is": {"matches": 25, "innings": null, "runs": 6, "average": null, "strike_rate": null, "highest": null, "hundreds": 0, "fifties": 0}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 64, "wickets": 229, "average": null, "economy": null, "best": "6/56", "five_wickets": null},
+        "ODIs": {"matches": 108, "wickets": 206, "average": null, "economy": null, "best": "7/57", "five_wickets": null},
+        "T20Is": {"matches": 25, "wickets": 27, "average": null, "economy": null, "best": "3/15", "five_wickets": null}
+      },
+      "milestones": [
+        "229 Test wickets and 206 ODI wickets",
+        "Best ODI figures of 7/57"
+      ],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+    },
+    "Shikhar Dhawan": {
+      "full_name": "Shikhar Dhawan",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Opening batter",
+      "teams": ["India"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "6,793 ODI runs at an average of 44.11 with 17 ODI centuries.",
+        "2,315 Test runs including 190 top score."
+      ],
+      "major_achievements": ["17 ODI centuries and 7 Test centuries"],
+      "batting_stats": {
+        "Tests": {"matches": 34, "innings": null, "runs": 2315, "average": 40.61, "strike_rate": null, "highest": "190", "hundreds": 7, "fifties": 5},
+        "ODIs": {"matches": 167, "innings": null, "runs": 6793, "average": 44.11, "strike_rate": null, "highest": "143", "hundreds": 17, "fifties": 39},
+        "T20Is": {"matches": 68, "innings": null, "runs": 1759, "average": 27.92, "strike_rate": null, "highest": "92", "hundreds": 0, "fifties": 11}
+      },
+      "bowling_stats": {},
+      "milestones": ["6,793 ODI runs and 17 ODI centuries"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+    },
+    "Cheteshwar Pujara": {
+      "full_name": "Cheteshwar Arvind Pujara",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm leg break",
+      "playing_role": "Top-order / Middle-order batter",
+      "teams": ["India", "Saurashtra"],
+      "international_career": {"formats": ["Tests", "ODIs"]},
+      "career_highlights": [
+        "7,195 Test runs in 103 Tests with 19 Test centuries.",
+        "21,301 First-Class runs with 66 centuries."
+      ],
+      "major_achievements": ["103 Test matches and 19 Test centuries"],
+      "batting_stats": {
+        "Tests": {"matches": 103, "innings": null, "runs": 7195, "average": 43.60, "strike_rate": null, "highest": "206*", "hundreds": 19, "fifties": 35},
+        "ODIs": {"matches": 5, "innings": null, "runs": 51, "average": 10.20, "strike_rate": null, "highest": null, "hundreds": 0, "fifties": 0}
+      },
+      "bowling_stats": {},
+      "milestones": ["7,195 Test runs with highest score 206*"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+    },
+    "Ajinkya Rahane": {
+      "full_name": "Ajinkya Madhukar Rahane",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm medium / off spin",
+      "playing_role": "Middle-order batter",
+      "teams": ["India", "Mumbai"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "5,077 Test runs across 85 Test matches with 12 centuries.",
+        "2,962 ODI runs in 90 ODIs."
+      ],
+      "major_achievements": ["12 Test centuries and 14,209 First-Class runs"],
+      "batting_stats": {
+        "Tests": {"matches": 85, "innings": null, "runs": 5077, "average": 38.46, "strike_rate": null, "highest": "147", "hundreds": 12, "fifties": 26},
+        "ODIs": {"matches": 90, "innings": null, "runs": 2962, "average": 35.26, "strike_rate": null, "highest": "111", "hundreds": 3, "fifties": 24},
+        "T20Is": {"matches": 20, "innings": null, "runs": 375, "average": 20.83, "strike_rate": null, "highest": "61", "hundreds": 0, "fifties": 1}
+      },
+      "bowling_stats": {},
+      "milestones": ["5,077 Test runs across 85 Tests"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+    },
+    "Shreyas Iyer": {
+      "full_name": "Shreyas Santosh Iyer",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm leg break",
+      "playing_role": "Middle-order batter",
+      "teams": ["India", "Mumbai"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "Century on Test debut (105) and consistent middle-order ODI batter.",
+        "1,820 T20I runs across 77 matches."
+      ],
+      "major_achievements": ["International centuries across Tests, ODIs, and T20Is"],
+      "batting_stats": {
+        "Tests": {"matches": 14, "innings": null, "runs": 811, "average": 36.86, "strike_rate": null, "highest": "105", "hundreds": 1, "fifties": 5},
+        "T20Is": {"matches": 77, "innings": null, "runs": 1820, "average": 31.38, "strike_rate": null, "highest": "102*", "hundreds": 1, "fifties": 11}
+      },
+      "bowling_stats": {},
+      "milestones": ["15 First-Class centuries and 6,408 FC runs"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+    },
+    "Kuldeep Yadav": {
+      "full_name": "Kuldeep Yadav",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Left-arm wrist spin (unorthodox)",
+      "playing_role": "Bowler",
+      "teams": ["India", "Uttar Pradesh"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "201 ODI wickets at an average of 27.30.",
+        "98 T20I wickets at an average of 14.20 with best bowling of 5/17."
+      ],
+      "major_achievements": ["201 ODI wickets", "Five-wicket hauls in Tests, ODIs, and T20Is"],
+      "batting_stats": {},
+      "bowling_stats": {
+        "Tests": {"matches": 19, "wickets": 80, "average": 23.36, "economy": null, "best": "5/40", "five_wickets": 5},
+        "ODIs": {"matches": 125, "wickets": 201, "average": 27.30, "economy": null, "best": "6/25", "five_wickets": 2},
+        "T20Is": {"matches": 56, "wickets": 98, "average": 14.20, "economy": null, "best": "5/17", "five_wickets": 2}
+      },
+      "milestones": ["201 ODI wickets", "80 Test wickets at 23.36 average"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+    },
+    "Bhuvneshwar Kumar": {
+      "full_name": "Bhuvneshwar Kumar Singh",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm medium / fast-medium",
+      "playing_role": "Bowler",
+      "teams": ["India", "Uttar Pradesh"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "141 ODI wickets, 90 T20I wickets, and 63 Test wickets for India.",
+        "Renowned swing bowler across all three formats."
+      ],
+      "major_achievements": ["294 international wickets across Tests, ODIs, and T20Is"],
+      "batting_stats": {
+        "Tests": {"matches": 21, "innings": null, "runs": 552, "average": 22.08, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 121, "innings": null, "runs": 552, "average": 14.15, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 87, "innings": null, "runs": 67, "average": 8.37, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 21, "wickets": 63, "average": 26.09, "economy": null, "best": null, "five_wickets": null},
+        "ODIs": {"matches": 121, "wickets": 141, "average": 35.11, "economy": null, "best": null, "five_wickets": null},
+        "T20Is": {"matches": 87, "wickets": 90, "average": 23.10, "economy": null, "best": null, "five_wickets": null}
+      },
+      "milestones": ["90 T20I wickets at 23.10 average", "141 ODI wickets"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+    },
+    "Suresh Raina": {
+      "full_name": "Suresh Kumar Raina",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Middle-order batter",
+      "teams": ["India", "Uttar Pradesh"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "5,615 ODI runs across 226 matches and 1,605 T20I runs.",
+        "First Indian batter to score centuries in all three international formats."
+      ],
+      "major_achievements": ["2011 ICC Cricket World Cup winner", "5,615 ODI runs"],
+      "batting_stats": {
+        "Tests": {"matches": 18, "innings": null, "runs": 768, "average": 26.48, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 226, "innings": null, "runs": 5615, "average": 35.31, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 78, "innings": null, "runs": 1605, "average": 29.18, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 18, "wickets": 13, "average": 46.38, "economy": null, "best": null, "five_wickets": null},
+        "ODIs": {"matches": 226, "wickets": 36, "average": 50.30, "economy": null, "best": null, "five_wickets": null},
+        "T20Is": {"matches": 78, "wickets": 13, "average": 34.00, "economy": null, "best": null, "five_wickets": null}
+      },
+      "milestones": ["5,615 ODI runs across 226 matches"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Suresh_Raina"
+    },
+    "Gautam Gambhir": {
+      "full_name": "Gautam Gambhir",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Right-arm leg break",
+      "playing_role": "Opening batter",
+      "teams": ["India", "Delhi"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "5,238 ODI runs and 4,154 Test runs for India.",
+        "Played match-defining innings in the 2007 T20 World Cup and 2011 ODI World Cup finals."
+      ],
+      "major_achievements": ["2007 ICC World Twenty20 and 2011 ICC Cricket World Cup winner"],
+      "batting_stats": {
+        "Tests": {"matches": 58, "innings": null, "runs": 4154, "average": 41.95, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 147, "innings": null, "runs": 5238, "average": 39.68, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 37, "innings": null, "runs": 932, "average": 27.41, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {},
+      "milestones": ["15,153 First-Class runs at 49.35 average", "5,238 ODI runs"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+    },
+    "Harbhajan Singh": {
+      "full_name": "Harbhajan Singh Plaha",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Off-spin bowler",
+      "teams": ["India", "Punjab"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "417 Test wickets across 103 Tests and 269 ODI wickets.",
+        "2,224 Test runs as a lower-order contributor."
+      ],
+      "major_achievements": ["417 Test wickets", "2007 T20 World Cup and 2011 ODI World Cup winner"],
+      "batting_stats": {
+        "Tests": {"matches": 103, "innings": null, "runs": 2224, "average": 18.23, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 236, "innings": null, "runs": 1237, "average": 13.30, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 28, "innings": null, "runs": 108, "average": 13.50, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 103, "wickets": 417, "average": 32.46, "economy": null, "best": null, "five_wickets": null},
+        "ODIs": {"matches": 236, "wickets": 269, "average": 33.35, "economy": null, "best": null, "five_wickets": null},
+        "T20Is": {"matches": 28, "wickets": 25, "average": 25.32, "economy": null, "best": null, "five_wickets": null}
+      },
+      "milestones": ["417 Test wickets", "269 ODI wickets"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Harbhajan_Singh"
+    },
+    "V. V. S. Laxman": {
+      "full_name": "Vangipurapu Venkata Sai Laxman",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Middle-order batter",
+      "teams": ["India", "Hyderabad"],
+      "international_career": {"formats": ["Tests", "ODIs"]},
+      "career_highlights": [
+        "8,781 Test runs across 134 Tests at an average of 45.97.",
+        "Famous for his iconic 281 against Australia at Eden Gardens in 2001."
+      ],
+      "major_achievements": ["134 Test matches", "19,730 First-Class runs"],
+      "batting_stats": {
+        "Tests": {"matches": 134, "innings": null, "runs": 8781, "average": 45.97, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 86, "innings": null, "runs": 2338, "average": 30.76, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {},
+      "milestones": ["8,781 Test runs in 134 Tests"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/VVS_Laxman"
+    },
+    "Sanju Samson": {
+      "full_name": "Sanju Viswanath Samson",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Wicketkeeper-batter",
+      "teams": ["India", "Kerala"],
+      "international_career": {"formats": ["ODIs", "T20Is"]},
+      "career_highlights": [
+        "ODI batting average of 56.66 across 16 matches with 1 century.",
+        "3 T20I centuries with a highest score of 111."
+      ],
+      "major_achievements": ["3 T20I centuries", "1,842 T20I runs"],
+      "batting_stats": {
+        "ODIs": {"matches": 16, "innings": null, "runs": 510, "average": 56.66, "strike_rate": null, "highest": "108", "hundreds": 1, "fifties": 3},
+        "T20Is": {"matches": 82, "innings": null, "runs": 1842, "average": 26.69, "strike_rate": null, "highest": "111", "hundreds": 3, "fifties": 11}
+      },
+      "bowling_stats": {},
+      "milestones": ["3 T20I centuries and 11 T20I fifties"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Sanju_Samson"
+    },
+    "Yuzvendra Chahal": {
+      "full_name": "Yuzvendra Singh Chahal",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm leg break",
+      "playing_role": "Leg-spin bowler",
+      "teams": ["India", "Haryana"],
+      "international_career": {"formats": ["ODIs", "T20Is"]},
+      "career_highlights": [
+        "121 ODI wickets (best 6/42) and 96 T20I wickets (best 6/25)."
+      ],
+      "major_achievements": ["Six-wicket hauls in both ODIs (6/42) and T20Is (6/25)"],
+      "batting_stats": {
+        "ODIs": {"matches": 72, "innings": null, "runs": 69, "average": null, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 80, "innings": null, "runs": 6, "average": null, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "ODIs": {"matches": 72, "wickets": 121, "average": 26.77, "economy": null, "best": "6/42", "five_wickets": null},
+        "T20Is": {"matches": 80, "wickets": 96, "average": 25.09, "economy": null, "best": "6/25", "five_wickets": null}
+      },
+      "milestones": ["121 ODI wickets and 96 T20I wickets"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+    },
+    "Axar Patel": {
+      "full_name": "Axar Rajeshbhai Patel",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Slow left-arm orthodox",
+      "playing_role": "All-rounder",
+      "teams": ["India", "Gujarat"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "57 Test wickets at 19.66 average and 116 T20I wickets across 116 matches."
+      ],
+      "major_achievements": ["Best Test bowling of 6/38", "116 T20I wickets"],
+      "batting_stats": {
+        "Tests": {"matches": 15, "innings": null, "runs": 688, "average": 34.40, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 79, "innings": null, "runs": 992, "average": 23.06, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 116, "innings": null, "runs": 829, "average": 16.25, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 15, "wickets": 57, "average": 19.66, "economy": null, "best": "6/38", "five_wickets": null},
+        "ODIs": {"matches": 79, "wickets": 86, "average": 31.69, "economy": null, "best": "4/62", "five_wickets": null},
+        "T20Is": {"matches": 116, "wickets": 116, "average": 23.51, "economy": null, "best": "4/26", "five_wickets": null}
+      },
+      "milestones": ["57 Test wickets at 19.66 average", "116 T20I wickets"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Axar_Patel"
+    },
+    "Ishant Sharma": {
+      "full_name": "Ishant Sharma",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm fast-medium",
+      "playing_role": "Fast bowler",
+      "teams": ["India", "Delhi"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "Played 105 Test matches taking 311 Test wickets with best bowling of 7/74.",
+        "Also claimed 115 ODI wickets."
+      ],
+      "major_achievements": ["105 Test matches", "311 Test wickets"],
+      "batting_stats": {
+        "Tests": {"matches": 105, "innings": null, "runs": 785, "average": 8.26, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 80, "innings": null, "runs": 72, "average": 4.80, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "T20Is": {"matches": 14, "innings": null, "runs": 8, "average": null, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 105, "wickets": 311, "average": 32.40, "economy": null, "best": "7/74", "five_wickets": null},
+        "ODIs": {"matches": 80, "wickets": 115, "average": 30.98, "economy": null, "best": "4/34", "five_wickets": null},
+        "T20Is": {"matches": 14, "wickets": 8, "average": 50.00, "economy": null, "best": "2/34", "five_wickets": null}
+      },
+      "milestones": ["311 Test wickets in 105 Tests"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+    },
+    "Ishan Kishan": {
+      "full_name": "Ishan Pranav Kumar Pandey Kishan",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Leg break / off break",
+      "playing_role": "Wicketkeeper-batter",
+      "teams": ["India", "Jharkhand"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "Scored an ODI double century (210).",
+        "2,016 T20I runs with a highest score of 103."
+      ],
+      "major_achievements": ["ODI double century (210)", "T20I century (103)"],
+      "batting_stats": {
+        "Tests": {"matches": 2, "innings": null, "runs": 78, "average": 78.00, "strike_rate": null, "highest": "52*", "hundreds": 0, "fifties": 1},
+        "ODIs": {"matches": 32, "innings": null, "runs": 1107, "average": 42.57, "strike_rate": null, "highest": "210", "hundreds": 2, "fifties": 7},
+        "T20Is": {"matches": 69, "innings": null, "runs": 2016, "average": 31.01, "strike_rate": null, "highest": "103", "hundreds": 1, "fifties": 14}
+      },
+      "bowling_stats": {},
+      "milestones": ["Highest ODI score of 210", "2,016 T20I runs"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+    },
+    "Dinesh Karthik": {
+      "full_name": "Krishnakumar Dinesh Karthik",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Wicketkeeper-batter",
+      "teams": ["India", "Tamil Nadu"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "Represented India across 26 Tests, 94 ODIs, and 60 T20Is."
+      ],
+      "major_achievements": ["1,752 ODI runs and 1,025 Test runs"],
+      "batting_stats": {
+        "Tests": {"matches": 26, "innings": null, "runs": 1025, "average": 25.00, "strike_rate": null, "highest": "129*", "hundreds": 1, "fifties": 7},
+        "ODIs": {"matches": 94, "innings": null, "runs": 1752, "average": 30.21, "strike_rate": null, "highest": "79", "hundreds": 0, "fifties": 9},
+        "T20Is": {"matches": 60, "innings": null, "runs": 686, "average": 26.38, "strike_rate": null, "highest": "55", "hundreds": 0, "fifties": 1}
+      },
+      "bowling_stats": {},
+      "milestones": ["Test top score of 129*"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Dinesh_Karthik"
+    },
+    "Javagal Srinath": {
+      "full_name": "Javagal Srinath",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Fast bowler",
+      "teams": ["India", "Karnataka"],
+      "international_career": {"formats": ["Tests", "ODIs"]},
+      "career_highlights": [
+        "315 ODI wickets across 229 matches and 236 Test wickets in 67 Tests."
+      ],
+      "major_achievements": ["315 ODI wickets", "236 Test wickets (best 8/86)"],
+      "batting_stats": {
+        "Tests": {"matches": 67, "innings": null, "runs": 1009, "average": 14.21, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null},
+        "ODIs": {"matches": 229, "innings": null, "runs": 883, "average": 10.63, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 67, "wickets": 236, "average": 30.49, "economy": null, "best": "8/86", "five_wickets": null},
+        "ODIs": {"matches": 229, "wickets": 315, "average": 28.08, "economy": null, "best": "5/23", "five_wickets": null}
+      },
+      "milestones": ["315 ODI wickets", "Best Test figures of 8/86"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Javagal_Srinath"
+    },
+    "Washington Sundar": {
+      "full_name": "Washington Sundar",
+      "batting_style": "Left-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "All-rounder",
+      "teams": ["India", "Tamil Nadu"],
+      "international_career": {"formats": ["Tests", "ODIs", "T20Is"]},
+      "career_highlights": [
+        "961 Test runs at 43.68 average and 42 Test wickets (best 7/59) in 20 Tests."
+      ],
+      "major_achievements": ["Test century and best Test bowling of 7/59"],
+      "batting_stats": {
+        "Tests": {"matches": 20, "innings": null, "runs": 961, "average": 43.68, "strike_rate": null, "highest": null, "hundreds": 1, "fifties": 6}
+      },
+      "bowling_stats": {
+        "Tests": {"matches": 20, "wickets": 42, "average": 32.24, "economy": null, "best": "7/59", "five_wickets": null}
+      },
+      "milestones": ["Test bowling best of 7/59", "Test batting average of 43.68"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Washington_Sundar"
+    },
+    "Ruturaj Gaikwad": {
+      "full_name": "Ruturaj Dashrat Gaikwad",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm off break",
+      "playing_role": "Top-order batter",
+      "teams": ["India", "Maharashtra"],
+      "international_career": {"formats": ["ODIs", "T20Is"]},
+      "career_highlights": [
+        "633 T20I runs at an average of 39.56 with a top score of 123*.",
+        "228 ODI runs with 1 century (105)."
+      ],
+      "major_achievements": ["International centuries in both ODIs (105) and T20Is (123*)"],
+      "batting_stats": {
+        "ODIs": {"matches": 9, "innings": null, "runs": 228, "average": 28.50, "strike_rate": null, "highest": "105", "hundreds": 1, "fifties": 1},
+        "T20Is": {"matches": 23, "innings": null, "runs": 633, "average": 39.56, "strike_rate": null, "highest": "123*", "hundreds": 1, "fifties": 4}
+      },
+      "bowling_stats": {},
+      "milestones": ["T20I top score of 123*", "ODI century (105)"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+    },
+    "Deepak Chahar": {
+      "full_name": "Deepak Lokendrasingh Chahar",
+      "batting_style": "Right-handed bat",
+      "bowling_style": "Right-arm medium / swing",
+      "playing_role": "Bowler",
+      "teams": ["India", "Rajasthan"],
+      "international_career": {"formats": ["ODIs", "T20Is"]},
+      "career_highlights": [
+        "Recorded exceptional T20I bowling figures of 6/7.",
+        "31 T20I wickets and 16 ODI wickets."
+      ],
+      "major_achievements": ["T20I best bowling figures of 6/7"],
+      "batting_stats": {
+        "ODIs": {"matches": 13, "innings": null, "runs": 203, "average": 33.83, "strike_rate": null, "highest": null, "hundreds": 0, "fifties": 2},
+        "T20Is": {"matches": 25, "innings": null, "runs": 53, "average": 26.50, "strike_rate": null, "highest": null, "hundreds": null, "fifties": null}
+      },
+      "bowling_stats": {
+        "ODIs": {"matches": 13, "wickets": 16, "average": 30.56, "economy": null, "best": "3/27", "five_wickets": null},
+        "T20Is": {"matches": 25, "wickets": 31, "average": 24.09, "economy": null, "best": "6/7", "five_wickets": null}
+      },
+      "milestones": ["Best T20I bowling figures of 6/7"],
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+    }
+  }
+}

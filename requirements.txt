@@ -1,0 +1,21 @@
+# Use PyTorch CPU wheel index so Linux/Streamlit Cloud avoids huge CUDA downloads
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core computer vision and deep learning dependencies
+# Pinned versions ensure full compatibility with facenet-pytorch 2.6.0 on CPU
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
+facenet-pytorch==2.6.0
+
+# Headless OpenCV works on Linux/Streamlit Cloud without libGL system libraries
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+Pillow==10.2.0
+
+# Machine learning, model saving, and evaluation plots
+scikit-learn==1.5.2
+joblib==1.4.2
+matplotlib==3.9.2
+
+# Web interface
+streamlit==1.40.2
